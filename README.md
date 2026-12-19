@@ -21,6 +21,8 @@ I like interfaces that feel calm to use and code that the next person can actual
 
 <img src="assets/femmefast.png" width="28" height="28" align="absmiddle" alt="Femme Fast icon" />&nbsp; **[Femme Fast](https://femmefast.vercel.app/)** &nbsp;·&nbsp; her wellness, on her schedule. A wellness app for phone and web.<br>Intermittent fasting, pill alarms that actually ring on Android, cycle tracking, weight journey and activity tracking &mdash; one private app.<br>React Native for mobile. I ship the Android builds myself, with an in-app updater that reads a release manifest.<br>→ [**Open the live app**](https://femmefast.vercel.app/) &nbsp;·&nbsp; [releases and update manifest](https://github.com/pmae8/femme-fast-releases)
 
+<img src="assets/sorilab.png" width="28" height="28" align="absmiddle" alt="SoriLab icon" />&nbsp; **[SoriLab](https://sorilab.vercel.app/)** &nbsp;·&nbsp; a Korean pronunciation and EPS-TOPIK studio for phone and web.<br>Teacher Sori, an AI coach that explains every lesson in English and Korean voices, pronunciation grading from your own recording, a handwriting lab that scores letters written on paper through the camera, all 60 EPS-TOPIK chapters, a 40-question UBT exam simulator, and spaced-repetition review.<br>React + TypeScript + Vite + Tailwind on Firebase, with Vercel functions for the AI, speech and vision. Packaged for Android and iPhone with Capacitor.<br>→ [**Open the live app**](https://sorilab.vercel.app/) &nbsp;·&nbsp; [**download for Android and iPhone**](https://github.com/pmae8/sorilab-releases)
+
 > Most of my repositories are private, so this profile is quieter than the work behind it.
 
 ---
