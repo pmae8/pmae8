@@ -130,9 +130,19 @@
 <br />
 
 <p align="center">
-  <sub><b>CONTRIBUTION SNAKE</b> &nbsp;&middot;&nbsp; eating commits in real time</sub>
-  <br /><br />
-  <img src="https://raw.githubusercontent.com/pmae8/pmae8/output/snake.svg" alt="Contribution snake animation" width="860" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sec-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/sec-snake-light.svg" />
+    <img src="assets/sec-snake-light.svg" width="860" alt="Contribution snake" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pmae8/pmae8/output/snake.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pmae8/pmae8/output/snake-light.svg" />
+    <img src="https://raw.githubusercontent.com/pmae8/pmae8/output/snake-light.svg" width="860" alt="Contribution snake animation" />
+  </picture>
 </p>
 
 <p align="center">
