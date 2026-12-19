@@ -33,7 +33,7 @@
   <a href="https://financehubs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-financehub-dark.svg" /><img src="assets/card-financehub-light.svg" width="860" alt="FinanceHub — AI-powered personal finance tracker" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://financehubs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-fh-dark.svg" /><img src="assets/pill-live-fh-light.svg" height="28" alt="Open FinanceHub live app" /></picture></a>
+  <a href="https://financehubs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-fh-dark.svg" /><img src="assets/pill-live-fh-light.svg" height="28" alt="Open FinanceHub live app" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/financehub-releases/releases/latest/download/FinanceHub.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-apk-dark.svg" /><img src="assets/pill-apk-light.svg" height="28" alt="Download FinanceHub Android APK" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/financehub-releases/releases/latest/download/financehub-unsigned.ipa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-ipa-dark.svg" /><img src="assets/pill-ipa-light.svg" height="28" alt="Download FinanceHub iPhone IPA" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/financehub-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-releases-dark.svg" /><img src="assets/pill-releases-light.svg" height="28" alt="FinanceHub releases" /></picture></a>
 </p>
 
 <br />
