@@ -132,6 +132,7 @@
   - **Baga** (*Setpoint*) — tiny flame with a barbell and zero patience for skipped leg days.
   - **Moon** (*Femme Fast*) — keeps fasting timers, pill alarms, and cycle logs calm and quiet.
   - **Sori** (*SoriLab*) — wears a `소` headband and gently corrects my Korean pronunciation.
+  - **Stackwise** (*Stackwise*) — three clean bars, zero mascot drama, and 236 developer lessons.
 
   Most of my repositories are private, so this profile looks quieter than the work behind it — the real builds live behind the buttons above.
 
