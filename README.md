@@ -1,56 +1,144 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-light.svg" width="860" alt="Hey, I'm Mae — Front-end &amp; React Native developer" />
+  </picture>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=30&duration=3800&pause=700&color=A78BFA&center=true&vCenter=true&width=720&height=68&lines=Hi+there%2C+I'm+Precious+Mae!;Front-end+%26+React+Native+Developer;I+build+things+for+phones+and+browsers" alt="Precious Mae" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/pmae8/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg" /><img src="assets/btn-linkedin-light.svg" height="38" alt="LinkedIn" /></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/pmae8"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-instagram-dark.svg" /><img src="assets/btn-instagram-light.svg" height="38" alt="Instagram" /></picture></a>&nbsp;&nbsp;<a href="mailto:preciousmae0508@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><img src="assets/btn-email-light.svg" height="38" alt="Email Mae" /></picture></a>
+</p>
 
-<br>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/terminal-light.svg" />
+    <img src="assets/terminal-light.svg" width="860" alt="mae.config.ts" />
+  </picture>
+</p>
 
-**Front-end developer** working mostly in **TypeScript**, **React** and **React Native**.<br>I build web apps and ship them to phones.<br>
-I like interfaces that feel calm to use and code that the next person can actually read.
+<br />
 
-<a href="https://www.linkedin.com/in/pmae8/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://codepen.io/pmae8"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a> <a href="https://www.instagram.com/pmae8"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a> <a href="mailto:preciousmae0508@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sec-apps-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/sec-apps-light.svg" />
+    <img src="assets/sec-apps-light.svg" width="860" alt="What I'm building" />
+  </picture>
+</p>
 
-</div>
+<!-- FinanceHub -->
+<p align="center">
+  <a href="https://financehubs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-financehub-dark.svg" /><img src="assets/card-financehub-light.svg" width="860" alt="FinanceHub — AI-powered personal finance tracker" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://financehubs.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-fh-dark.svg" /><img src="assets/pill-live-fh-light.svg" height="28" alt="Open FinanceHub live app" /></picture></a>
+</p>
 
----
+<br />
 
-### What I'm building
+<!-- Setpoint -->
+<p align="center">
+  <a href="https://setpoint-gym.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-setpoint-dark.svg" /><img src="assets/card-setpoint-light.svg" width="860" alt="Setpoint — personal gym coach for phone and web" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://setpoint-gym.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-sp-dark.svg" /><img src="assets/pill-live-sp-light.svg" height="28" alt="Open Setpoint live app" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/setpoint-releases/releases/latest/download/Setpoint.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-apk-dark.svg" /><img src="assets/pill-apk-light.svg" height="28" alt="Download Setpoint Android APK" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/setpoint-releases/releases/latest/download/setpoint-unsigned.ipa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-ipa-dark.svg" /><img src="assets/pill-ipa-light.svg" height="28" alt="Download Setpoint iPhone IPA" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/setpoint-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-releases-dark.svg" /><img src="assets/pill-releases-light.svg" height="28" alt="Setpoint releases" /></picture></a>
+</p>
 
-<img src="assets/financehub.png" width="28" height="28" align="absmiddle" alt="FinanceHub icon" />&nbsp; **[FinanceHub](https://financehubs.vercel.app/)** &nbsp;·&nbsp; the biggest thing I've built. An AI-powered personal finance tracker.<br>Expenses, income, budgets, savings goals, net worth, subscriptions, and debt payoff using Snowball and Avalanche strategies &mdash; plus AI insights from an in-app assistant. No bank sync needed.<br>React + TypeScript + Vite + Tailwind on Supabase/Postgres, packaged for Android with Capacitor. 25 screens, 197 database migrations.<br>→ [**Open the live app**](https://financehubs.vercel.app/)
+<br />
 
-<img src="assets/setpoint.png" width="28" height="28" align="absmiddle" alt="Setpoint icon" />&nbsp; **[Setpoint](https://setpoint-gym.vercel.app/)** &nbsp;·&nbsp; a gym coach in your pocket. A personal gym app for phone and web.<br>A coach guide that writes the weekly plan (sets, reps, rest, tempo, RPE, loads and cardio machine settings), over 100 animated 3D form guides, workout logging with history, daily steps, weight, private progress photos, challenges, and a share studio that posts your session to Instagram and Facebook Stories.<br>Bare React Native + Next.js on Supabase, with shared TypeScript packages for the coach engine and the animation rig. Android builds with an in-app updater, iOS builds through Codemagic.<br>→ [**Open the live app**](https://setpoint-gym.vercel.app/) &nbsp;·&nbsp; [releases and update manifest](https://github.com/pmae8/setpoint-releases)
+<!-- Femme Fast -->
+<p align="center">
+  <a href="https://femmefast.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-femmefast-dark.svg" /><img src="assets/card-femmefast-light.svg" width="860" alt="Femme Fast — personal wellness app for phone and web" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://femmefast.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-ff-dark.svg" /><img src="assets/pill-live-ff-light.svg" height="28" alt="Open Femme Fast live app" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/femme-fast-releases/releases/latest/download/FemmeFast.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-apk-dark.svg" /><img src="assets/pill-apk-light.svg" height="28" alt="Download Femme Fast Android APK" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/femme-fast-releases/releases/latest/download/FemmeFast-unsigned.ipa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-ipa-dark.svg" /><img src="assets/pill-ipa-light.svg" height="28" alt="Download Femme Fast iPhone IPA" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/femme-fast-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-releases-dark.svg" /><img src="assets/pill-releases-light.svg" height="28" alt="Femme Fast releases" /></picture></a>
+</p>
 
-<img src="assets/femmefast.png" width="28" height="28" align="absmiddle" alt="Femme Fast icon" />&nbsp; **[Femme Fast](https://femmefast.vercel.app/)** &nbsp;·&nbsp; her wellness, on her schedule. A wellness app for phone and web.<br>Intermittent fasting, pill alarms that actually ring on Android, cycle tracking, weight journey and activity tracking &mdash; one private app.<br>React Native for mobile. I ship the Android builds myself, with an in-app updater that reads a release manifest.<br>→ [**Open the live app**](https://femmefast.vercel.app/) &nbsp;·&nbsp; [releases and update manifest](https://github.com/pmae8/femme-fast-releases)
+<br />
 
-<img src="assets/sorilab.png" width="28" height="28" align="absmiddle" alt="SoriLab icon" />&nbsp; **[SoriLab](https://sorilab.vercel.app/)** &nbsp;·&nbsp; a Korean pronunciation and EPS-TOPIK studio for phone and web.<br>Teacher Sori, an AI coach that explains every lesson in English and Korean voices, pronunciation grading from your own recording, a handwriting lab that scores letters written on paper through the camera, all 60 EPS-TOPIK chapters, a 40-question UBT exam simulator, and spaced-repetition review.<br>React + TypeScript + Vite + Tailwind on Firebase, with Vercel functions for the AI, speech and vision. Packaged for Android and iPhone with Capacitor.<br>→ [**Open the live app**](https://sorilab.vercel.app/) &nbsp;·&nbsp; [**download for Android and iPhone**](https://github.com/pmae8/sorilab-releases)
+<!-- SoriLab -->
+<p align="center">
+  <a href="https://sorilab.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sorilab-dark.svg" /><img src="assets/card-sorilab-light.svg" width="860" alt="SoriLab — Korean pronunciation and EPS-TOPIK studio" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://sorilab.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-sl-dark.svg" /><img src="assets/pill-live-sl-light.svg" height="28" alt="Open SoriLab live app" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/sorilab-releases/releases/latest/download/SoriLab.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-apk-dark.svg" /><img src="assets/pill-apk-light.svg" height="28" alt="Download SoriLab Android APK" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/sorilab-releases/releases/latest/download/sorilab-unsigned.ipa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-ipa-dark.svg" /><img src="assets/pill-ipa-light.svg" height="28" alt="Download SoriLab iPhone IPA" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/sorilab-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-releases-dark.svg" /><img src="assets/pill-releases-light.svg" height="28" alt="SoriLab releases" /></picture></a>
+</p>
 
-> Most of my repositories are private, so this profile is quieter than the work behind it.
+<br />
 
----
+<details>
+  <summary><b>How to install the Android APK or iPhone IPA (no app store needed)</b></summary>
+  <br />
 
-### Tech I reach for
+  - **Android:** Tap the APK button on your phone, allow installs from Chrome once, and install. Updates install right on top and keep your data.
+  - **iPhone (sideload):** Download the unsigned IPA and install it with [SideStore](https://sidestore.io/) (from your phone) or [Sideloadly](https://sideloadly.io/) (Windows / Mac) using a free Apple ID. Full step-by-step instructions live inside each app's releases page.
+  - **iPhone (no sideload):** Open the live web app in Safari, tap **Share**, then **Add to Home Screen**.
 
-**Languages**
+</details>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="34" alt="TypeScript" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="34" alt="JavaScript" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="34" alt="Python" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="34" alt="HTML5" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="34" alt="CSS3" />
+<br />
 
-**Web**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/sec-stack-light.svg" />
+    <img src="assets/sec-stack-light.svg" width="860" alt="Tech I reach for" />
+  </picture>
+</p>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="34" alt="React" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="34" alt="Next.js" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" height="34" alt="Vite" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="34" alt="Tailwind CSS" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img src="assets/stack-light.svg" width="860" alt="Languages, Web, Mobile, Data and Tooling" />
+  </picture>
+</p>
 
-**Mobile**
+<br />
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="34" alt="React Native" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="34" alt="Kotlin" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="34" alt="Java" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" height="34" alt="Swift" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/sec-arcade-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/sec-arcade-light.svg" />
+    <img src="assets/sec-arcade-light.svg" width="860" alt="Honest dev stats" />
+  </picture>
+</p>
 
-**Data &amp; tooling**
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+    <img src="assets/stats-light.svg" width="860" alt="Char sheet and current side quests" />
+  </picture>
+</p>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="34" alt="Firebase" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="34" alt="Supabase" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="34" alt="PostgreSQL" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="34" alt="Git" />&nbsp;&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="34" alt="Figma" />
+<details>
+  <summary><b>Click to unlock mascot lore (and why most repos are private)</b></summary>
+  <br />
 
----
+  - **Kuya** (*FinanceHub*) — watches the budget so I don't pretend iced coffee doesn't count.
+  - **Baga** (*Setpoint*) — tiny flame with a barbell and zero patience for skipped leg days.
+  - **Moon** (*Femme Fast*) — keeps fasting timers, pill alarms, and cycle logs calm and quiet.
+  - **Sori** (*SoriLab*) — wears a `소` headband and gently corrects my Korean pronunciation.
 
-<div align="center">
+  Most of my repositories are private, so this profile looks quieter than the work behind it — the real builds live behind the buttons above.
 
-<img src="https://raw.githubusercontent.com/pmae8/pmae8/output/snake.svg" alt="Contribution snake animation" />
+</details>
 
-<sub>Thanks for stopping by.</sub>
+<br />
 
-</div>
+<p align="center">
+  <sub><b>CONTRIBUTION SNAKE</b> &nbsp;&middot;&nbsp; eating commits in real time</sub>
+  <br /><br />
+  <img src="https://raw.githubusercontent.com/pmae8/pmae8/output/snake.svg" alt="Contribution snake animation" width="860" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img src="assets/footer-light.svg" width="860" alt="Thanks for wandering in" />
+  </picture>
+</p>

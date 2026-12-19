@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="92" viewBox="0 0 860 92" role="img" aria-label="Thanks for stopping by">
+  <defs>
+    <clipPath id="fClip"><rect x="1" y="1" width="858" height="90" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <rect x="0" y="0" width="860" height="92" fill="#FFFFFF"/>
+    <path d="M0 64 Q140 42 280 62 T560 58 T860 64 L860 92 L0 92 Z" fill="#E9EEF8" opacity="0.9">
+      <animate attributeName="d" values="M0 64 Q140 42 280 62 T560 58 T860 64 L860 92 L0 92 Z;M0 60 Q140 76 280 56 T560 66 T860 60 L860 92 L0 92 Z;M0 64 Q140 42 280 62 T560 58 T860 64 L860 92 L0 92 Z" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path d="M0 72 Q180 58 360 72 T720 68 T860 74 L860 92 L0 92 Z" fill="#F4F6FB"/>
+    <!-- Brand dots -->
+    <circle cx="406" cy="24" r="3.5" fill="#2DD4BF"/>
+    <circle cx="422" cy="24" r="3.5" fill="#FB923C"/>
+    <circle cx="438" cy="24" r="3.5" fill="#F472B6"/>
+    <circle cx="454" cy="24" r="3.5" fill="#A78BFA"/>
+    <text x="430" y="48" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#0F172A">Thanks for wandering in.</text>
+    <text x="430" y="68" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10.5" fill="#64748B">go tap one of the apps above &#8212; they&#8217;re way more fun than reading a README</text>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="90.5" rx="18" fill="none" stroke="#DCE3EE" stroke-width="1"/>
+</svg>

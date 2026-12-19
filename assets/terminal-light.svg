@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="148" viewBox="0 0 860 148" role="img" aria-label="mae.config.ts">
+  <defs>
+    <clipPath id="tClip"><rect x="1" y="1" width="858" height="146" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#tClip)">
+    <rect x="0" y="0" width="860" height="148" fill="#F8FAFC"/>
+    <rect x="0" y="0" width="860" height="32" fill="#EEF2F7"/>
+    <line x1="0" y1="32" x2="860" y2="32" stroke="#DCE3EE" stroke-width="1"/>
+    <circle cx="18" cy="16" r="5" fill="#F87171"/>
+    <circle cx="35" cy="16" r="5" fill="#FBBF24"/>
+    <circle cx="52" cy="16" r="5" fill="#34D399"/>
+    <text x="430" y="20" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="11.5" font-weight="600" fill="#64748B">mae.config.ts</text>
+    <rect x="814" y="8" width="30" height="16" rx="4" fill="#3178C6" opacity="0.9"/>
+    <text x="829" y="19.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="9.5" font-weight="800" fill="#FFFFFF">TS</text>
+
+    <g font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="12.5">
+      <text x="20" y="55" fill="#94A3B8">1</text>
+      <text x="44" y="55"><tspan fill="#7C3AED">const</tspan> <tspan fill="#B45309">mae</tspan> <tspan fill="#64748B">= {</tspan></text>
+
+      <text x="20" y="75" fill="#94A3B8">2</text>
+      <text x="44" y="75">  <tspan fill="#0369A1">shipsTo</tspan><tspan fill="#64748B">:</tspan>   <tspan fill="#64748B">[</tspan><tspan fill="#047857">"browser"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#047857">"Android APK"</tspan><tspan fill="#64748B">,</tspan> <tspan fill="#047857">"iPhone IPA"</tspan><tspan fill="#64748B">],</tspan></text>
+
+      <text x="20" y="95" fill="#94A3B8">3</text>
+      <text x="44" y="95">  <tspan fill="#0369A1">weakness</tspan><tspan fill="#64748B">:</tspan>  <tspan fill="#047857">"giving every side project its own cute mascot"</tspan><tspan fill="#64748B">,</tspan></text>
+
+      <text x="20" y="115" fill="#94A3B8">4</text>
+      <text x="44" y="115">  <tspan fill="#0369A1">sideQuest</tspan><tspan fill="#64748B">:</tspan> <tspan fill="#047857">"practicing Korean by building SoriLab"</tspan><tspan fill="#64748B">,</tspan></text>
+
+      <text x="20" y="135" fill="#94A3B8">5</text>
+      <text x="44" y="135"><tspan fill="#64748B">};</tspan>  <tspan fill="#94A3B8">// most repos are private &#8212; scroll down to try the apps</tspan></text>
+      <rect x="498" y="123" width="7" height="14" rx="1.5" fill="#7C3AED">
+        <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="146.5" rx="16" fill="none" stroke="#DCE3EE" stroke-width="1.2"/>
+</svg>

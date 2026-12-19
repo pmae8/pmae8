@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="28" viewBox="0 0 134 28" role="img" aria-label="Releases &amp; notes">
+  <rect x="0.75" y="0.75" width="132.5" height="26.5" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <g transform="translate(11, 7)" stroke="#0F172A" fill="#0F172A"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.5V3.5a1 1 0 0 1 1-1h5l5 5a1 1 0 0 1 0 1.4l-4.6 4.6a1 1 0 0 1-1.4 0l-5-5z"/><circle cx="5.8" cy="5.8" r="0.8" stroke="none"/></svg></g>
+  <text x="29" y="18" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">Releases &amp; notes</text>
+</svg>
