@@ -83,7 +83,7 @@
   <a href="https://mycvos.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-careeros-dark.svg" /><img src="assets/card-careeros-light.svg" width="860" alt="CareerOS — CV builder and niche portfolio hub" /></picture></a>
 </p>
 <p align="center">
-  <a href="https://mycvos.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-co-dark.svg" /><img src="assets/pill-live-co-light.svg" height="28" alt="Open CareerOS live app" /></picture></a>
+  <a href="https://mycvos.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-co-dark.svg" /><img src="assets/pill-live-co-light.svg" height="28" alt="Open CareerOS live app" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/careeros-releases/releases/latest/download/CareerOS.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-apk-dark.svg" /><img src="assets/pill-apk-light.svg" height="28" alt="Download CareerOS Android APK" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/careeros-releases/releases/latest/download/CareerOS-unsigned.ipa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-ipa-dark.svg" /><img src="assets/pill-ipa-light.svg" height="28" alt="Download CareerOS iPhone IPA" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/careeros-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-releases-dark.svg" /><img src="assets/pill-releases-light.svg" height="28" alt="CareerOS releases" /></picture></a>
 </p>
 
 <br />
@@ -153,7 +153,7 @@
   - **Moon** (*Femme Fast*) — keeps fasting timers, pill alarms, and cycle logs calm and quiet.
   - **Sori** (*SoriLab*) — wears a `소` headband and gently corrects my Korean pronunciation.
   - **Stackwise** (*Stackwise*) — three clean bars, zero mascot drama, and 236 developer lessons.
-  - **C.** (*CareerOS*) — quiet ink-chop monogram holding 15 CV templates, 17 portfolio themes, and job leads.
+  - **C.** (*CareerOS*) — quiet ink-chop monogram holding 15 CV templates, 20 portfolio themes, and job leads.
   - **Oto** (*OtoLab*) — Sori's Japanese cousin in an `音` headband, coaching Kana, JFT-Basic, and JLPT.
 
   Most of my repositories are private, so this profile looks quieter than the work behind it — the real builds live behind the buttons above.
