@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="860" height="184" viewBox="0 0 860 184" role="img" aria-label="CareerOS - CV builder &amp; niche portfolio hub">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F6F8FC"/>
+    </linearGradient>
+    <radialGradient id="spot" cx="10%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#63A4C9" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#63A4C9" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cClip"><rect x="1" y="1" width="858" height="182" rx="20"/></clipPath>
+    <clipPath id="icoClip"><rect x="0" y="0" width="82" height="82" rx="21"/></clipPath>
+  </defs>
+  <g clip-path="url(#cClip)">
+    <rect x="0" y="0" width="860" height="184" fill="url(#bg)"/>
+    <rect x="0" y="0" width="860" height="184" fill="url(#spot)"/>
+    <!-- Left accent edge strip -->
+    <rect x="0" y="28" width="4" height="128" rx="2" fill="#63A4C9" opacity="0.85"/>
+
+    <!-- Mascot Tile -->
+    <g transform="translate(26, 51)">
+      <rect x="-5" y="-5" width="92" height="92" rx="24" fill="#63A4C9" opacity="0.11"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 0 -3; 0 0" dur="4s" repeatCount="indefinite"/>
+        <svg width="82" height="82" viewBox="0 0 128 128"><rect width="128" height="128" rx="32.0" fill="#1B4965"/><rect x="13" y="13" width="102" height="102" rx="22" fill="none" stroke="#92AFC0" stroke-width="5"/><text x="57" y="88" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="76" font-weight="700" fill="#FFFFFF">C</text><circle cx="84" cy="83" r="8" fill="#FFFFFF"/><rect x="0" y="0" width="128" height="128" rx="32.0" fill="none" stroke="#63A4C9" stroke-opacity="0.55" stroke-width="2"/></svg>
+      </g>
+    </g>
+
+    <!-- Copy Block -->
+    <g transform="translate(132, 26)">
+      <rect x="0" y="0" width="182" height="20" rx="10" fill="#63A4C91A" stroke="#63A4C955" stroke-width="1"/>
+      <text x="91.0" y="13.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#1B4965">CAREER  |  CV &amp; PORTFOLIO</text>
+
+      <text x="0" y="50" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-0.4" fill="#0F172A">CareerOS<tspan dx="10" dy="-1" font-size="13.5" font-weight="500" letter-spacing="0" fill="#64748B">&#183;  CV builder &amp; niche portfolio hub</tspan></text>
+
+      <text x="0" y="76" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#334155">15 print-ready CV templates, 17 customizable portfolio themes with 92 tech logos,</text>
+      <text x="0" y="96" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.8" fill="#334155">7 live job feeds, OFW 5-stage checklist, DMW directory &amp; EPS-TOPIK alerts.</text>
+
+      <rect x="0" y="114" width="50" height="21" rx="10.5" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1"/><text x="25.0" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10" font-weight="600" fill="#334155">React</text>
+<rect x="56" y="114" width="83" height="21" rx="10.5" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1"/><text x="97.5" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10" font-weight="600" fill="#334155">TypeScript</text>
+<rect x="145" y="114" width="46" height="21" rx="10.5" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1"/><text x="168.0" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10" font-weight="600" fill="#334155">Vite</text>
+<rect x="197" y="114" width="70" height="21" rx="10.5" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1"/><text x="232.0" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10" font-weight="600" fill="#334155">Supabase</text>
+<rect x="273" y="114" width="76" height="21" rx="10.5" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1"/><text x="311.0" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10" font-weight="600" fill="#334155">Capacitor</text>
+    </g>
+
+    <!-- Right Mini Live Widget -->
+    <g transform="translate(664, 21)">
+      
+      <rect x="0" y="0" width="174" height="142" rx="16" fill="#F8FAFC" stroke="#DCE3EE" stroke-width="1"/>
+      <text x="16" y="22" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8" fill="#64748B">CV &amp; PORTFOLIO</text>
+      <circle cx="154" cy="18" r="3.5" fill="#B54A24">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Mini animated CV sheet -->
+      <rect x="44" y="34" width="86" height="72" rx="7" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1"/>
+      <rect x="52" y="42" width="18" height="18" rx="4" fill="#1B4965" opacity="0.22"/>
+      <text x="61" y="55" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-size="11" font-weight="700" fill="#1B4965">C.</text>
+      <rect x="76" y="44" width="44" height="5" rx="2.5" fill="#1B4965">
+        <animate attributeName="width" values="30;46;30" dur="3.6s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="76" y="53" width="32" height="3.5" rx="1.75" fill="#DCE3EE"/>
+      <rect x="52" y="68" width="68" height="3.5" rx="1.75" fill="#DCE3EE"/>
+      <rect x="52" y="76" width="54" height="3.5" rx="1.75" fill="#DCE3EE"/>
+      <rect x="52" y="84" width="62" height="3.5" rx="1.75" fill="#B54A24" opacity="0.72">
+        <animate attributeName="width" values="38;66;38" dur="4.1s" begin="0.4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="52" y="92" width="44" height="3.5" rx="1.75" fill="#DCE3EE"/>
+      <!-- Floating mini seal -->
+      <circle cx="130" cy="40" r="8" fill="#B54A24">
+        <animate attributeName="r" values="7;8.8;7" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M126.5 40 l2.5 2.5 l4.5 -5" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="16" y="126" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10" font-weight="700" fill="#1B4965">15 CV tmpl</text>
+      <text x="158" y="126" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', Consolas, Menlo, monospace" font-size="10" fill="#64748B">17 themes</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="182.5" rx="20" fill="none" stroke="#DCE3EE" stroke-width="1.2"/>
+</svg>

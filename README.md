@@ -78,6 +78,26 @@
 
 <br />
 
+<!-- CareerOS -->
+<p align="center">
+  <a href="https://mycvos.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-careeros-dark.svg" /><img src="assets/card-careeros-light.svg" width="860" alt="CareerOS — CV builder and niche portfolio hub" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://mycvos.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-co-dark.svg" /><img src="assets/pill-live-co-light.svg" height="28" alt="Open CareerOS live app" /></picture></a>
+</p>
+
+<br />
+
+<!-- OtoLab -->
+<p align="center">
+  <a href="https://otolab-pied.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-otolab-dark.svg" /><img src="assets/card-otolab-light.svg" width="860" alt="OtoLab — Japanese pronunciation and exam studio" /></picture></a>
+</p>
+<p align="center">
+  <a href="https://otolab-pied.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-live-ol-dark.svg" /><img src="assets/pill-live-ol-light.svg" height="28" alt="Open OtoLab live app" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/otolab-releases/releases/latest/download/OtoLab.apk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-apk-dark.svg" /><img src="assets/pill-apk-light.svg" height="28" alt="Download OtoLab Android APK" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/otolab-releases/releases/latest/download/otolab-unsigned.ipa"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-ipa-dark.svg" /><img src="assets/pill-ipa-light.svg" height="28" alt="Download OtoLab iPhone IPA" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/pmae8/otolab-releases"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/pill-releases-dark.svg" /><img src="assets/pill-releases-light.svg" height="28" alt="OtoLab releases" /></picture></a>
+</p>
+
+<br />
+
 <details>
   <summary><b>How to install the Android APK or iPhone IPA (no app store needed)</b></summary>
   <br />
@@ -133,6 +153,8 @@
   - **Moon** (*Femme Fast*) — keeps fasting timers, pill alarms, and cycle logs calm and quiet.
   - **Sori** (*SoriLab*) — wears a `소` headband and gently corrects my Korean pronunciation.
   - **Stackwise** (*Stackwise*) — three clean bars, zero mascot drama, and 236 developer lessons.
+  - **C.** (*CareerOS*) — quiet ink-chop monogram holding 15 CV templates, 17 portfolio themes, and job leads.
+  - **Oto** (*OtoLab*) — Sori's Japanese cousin in an `音` headband, coaching Kana, JFT-Basic, and JLPT.
 
   Most of my repositories are private, so this profile looks quieter than the work behind it — the real builds live behind the buttons above.
 
